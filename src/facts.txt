@@ -1,0 +1,45 @@
+cellular organisms|Every living thing traces back to one shared ancestor, a single-celled organism known as LUCA.|10.1038/s41559-024-02461-1
+Bacteria|Studies disagree on when the main branches split: one says after 3.4 billion years ago, another says 4.05 to 4.49 billion.|10.1038/s41559-018-0644-x,10.1038/s41467-023-42924-w
+Cyanobacteria|They filled the air with oxygen. Their age is debated: another study puts it at only 1.0 to 1.9 billion years.|10.1098/rspb.2021.0675,10.1038/s41559-018-0644-x
+=Archaea and eukaryotes|Archaea look like bacteria, but the way they start reading a gene is closer to ours.|10.1073/pnas.94.12.6042
+=Asgard archaea and eukaryotes|Asgard archaea are the closest known relatives of all complex cells. Our line split from the nearest of them about 2.2 to 2.7 billion years ago.|10.1038/s41586-021-03494-3,10.1038/s41467-023-42924-w
+Eukaryota|A cell related to the Asgard archaea took in a bacterium, which became the mitochondria that still power your cells.|10.1016/j.cub.2017.09.015
+=Plants, algae and their kin|An early cell here took in a blue-green bacterium, which became the green parts of plant cells.|10.1038/s41559-018-0644-x
+Embryophyta|Plants move onto land.|10.1073/pnas.1719588115
+Fungi|Mushrooms, moulds and yeasts. Their age is uncertain because soft bodies rarely become fossils.|10.1038/s41559-025-02851-z
+=Amoebas, fungi and animals|You are closer to an amoeba than to any plant.|
+Opisthokonta|A mushroom is closer to you than to a plant. The shared ancestor was probably a single cell pushed along by one tail at the back.|10.1016/j.fbr.2011.01.003
+Holozoa|Single-celled life close to animals. Some already had genes that animals use to hold cells together.|10.1073/pnas.1002257107
+=Collar cells and animals|Collar flagellates are the closest living relatives of animals. They look much like the feeding cells of a sponge, though not identical.|10.1038/nature06617,10.1371/journal.pbio.3000226
+Metazoa|Many cells, one body. Whether sponges or comb jellies split off first is still debated.|10.1038/s41586-023-05936-6
+=Animals with tissues|Jellyfish and corals are closer to you than sponges are.|
+Bilateria|A front and a back, a left and a right. Most animals share this body plan.|
+Deuterostomia|Starfish are closer to you than insects are.|10.1038/nature05241
+Chordata|A stiff rod along the back, the notochord. In us it forms the soft centre of the discs in the spine.|10.1242/dev.00331
+=Tunicates and vertebrates|Sea squirts are the closest living relatives of animals with a backbone.|10.1038/nature04336
+Vertebrata|Animals with a skull. Nearly all of them also have a backbone.|
+Gnathostomata (superclass in phylum Chordata)|Jaws appear. How they first formed is still debated.|
+Euteleostomi|A bony skeleton. Bichirs, an early branch of ray-finned fish, have lungs too, so lungs are probably older than life on land.|10.1038/srep30580
+Sarcopterygii|Fins on a fleshy, bony stalk. Your arms and legs grew out of fins like these.|10.1038/nature04637
+=Lungfish and four-limbed animals|Lungfish are the closest living fish to you.|10.1038/s41586-021-03198-8
+Tetrapoda|Wrists, ankles and fingers set these limbs apart from fins.|10.1038/nature04637
+Amniota|The embryo grows inside membranes that keep it wet, so eggs no longer need a pond.|10.1002/jmor.21380
+Mammalia|Hair, milk and three small bones in the middle ear, two of which were once the jaw joint.|10.1111/j.1469-7580.2012.01526.x
+Theria|Live young instead of eggs.|
+Eutheria|A long pregnancy, fed by the placenta.|
+Boreoeutheria|The group that holds mice, bats, whales and us.|
+Euarchontoglires|Mice and rabbits are closer to you than dogs are.|
+=Treeshrews, colugos and primates|The order of these branches is not settled. One study found that colugos, not treeshrews, are our closest relatives here.|10.1126/science.1147555
+Primates|An early relative already had a grasping foot with a nail on the big toe.|10.1126/science.1078249
+Haplorrhini|We cannot make our own vitamin C, because the gene for it stopped working in our ancestors.|10.1007/s10709-010-9537-x
+Simiiformes|Monkeys of the Americas split from our line here.|
+Catarrhini|Three kinds of colour vision cell, in males and females alike. In most American monkeys this varies.|10.1098/rstb.2000.0773
+Hominoidea|The tail is gone. Your tailbone is what remains.|10.1038/s41586-024-07095-8
+Hominidae|Orangutans, gorillas, chimpanzees, bonobos and us.|
+Homininae|The African great apes and us.|
+=Chimpanzees and humans|Chimpanzees and bonobos are closer to you than they are to gorillas.|10.1038/nature11128
+=Human line|Lucy’s species already walked upright with a brain about a third the size of ours. The exact order of these species is uncertain.|si:australopithecus-afarensis
+Homo|Our genus. Several human species lived at the same time.|
+=Late humans|These groups met and had children together, so many people today carry a little of their DNA.|10.1126/science.1188021,10.1016/j.cell.2018.02.031
+=Neanderthals and Denisovans|They split from each other more than 390,000 years ago.|10.1038/s41586-018-0455-x
+Homo sapiens|The oldest known fossils, from Jebel Irhoud in Morocco, are about 315,000 years old.|10.1038/nature22335

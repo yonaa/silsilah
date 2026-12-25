@@ -1,0 +1,75 @@
+# group | youngest | oldest (million years ago) | source. When the branches inside this group split.
+cellular organisms|4090|4330|moody
+Eukaryota|1679|1866|parfrey
+Metazoa|650|833|reis
+=Animals with tissues|626|746|reis
+Bilateria|596|688|reis
+Protostomia|578|653|reis
+Deuterostomia|587|662|reis
+Cnidaria|529|636.1|benton
+Ecdysozoa|528.82|636.1|benton
+Lophotrochozoa|550.25|636.1|benton
+Arthropoda|514|636.1|benton
+Echinodermata|509|549|benton
+Insecta|479|479|misof
+Chordata|514|636.1|benton
+=Tunicates and vertebrates|514|636.1|benton
+Vertebrata|457.5|636.1|benton
+Cyclostomata|358.5|636.1|benton
+Gnathostomata (superclass in phylum Chordata)|420.7|468.4|benton
+Chondrichthyes|333.56|422.4|benton
+Euteleostomi|420.7|444.9|benton
+Actinopterygii|378.19|422.4|benton
+Sarcopterygii|408|427.9|benton
+=Lungfish and four-limbed animals|408|427.9|benton
+Tetrapoda|337|351|benton
+Amphibia|250|272.8|benton
+Amniota|318|332.9|benton
+Sauropsida|255.9|295.9|benton
+Lepidosauria|238|252.7|benton
+Squamata|168.9|209.5|benton
+Archosauria|247.1|260.2|benton
+Aves|66|86.8|benton
+Mammalia|164.9|201.5|benton
+Theria|156.3|169.6|benton
+Metatheria|47.6|131.3|benton
+Eutheria|61.6|164.6|benton
+Afrotheria|56|164.6|benton
+Elephantidae|5.33|23.03|benton
+Xenarthra|47.6|164.6|benton
+Boreoeutheria|61.6|164.6|benton
+Laurasiatheria|61.6|164.6|benton
+Carnivora|37.3|66|benton
+Cetartiodactyla|52.4|66|benton
+Cetacea|33.9|56|benton
+Euarchontoglires|61.6|164.6|benton
+Glires|56|164.6|benton
+Rodentia|56|66|benton
+=Treeshrews, colugos and primates|61.6|164.6|benton
+Primates|56|66|benton
+Strepsirrhini|33.9|56|benton
+Simiiformes|33.9|66|benton
+Catarrhini|24.44|34|benton
+Hominoidea|11.6|33.9|benton
+Hominidae|11.6|33.9|benton
+=Chimpanzees and humans|6.5|10|benton
+=Late humans|0.2|1|benton
+=Archaea and eukaryotes|3370|3950|atp
+Euryarchaeota|2425|2881|betts
+Cyanobacteria|2774|2958|fournier
+=Plants, algae and their kin|1118|1667|betts
+SAR|1115|1645|betts
+Opisthokonta|1125|1707|betts
+Fungi|896|1401|szantho
+Chloroplastida|669.9|972.4|morris
+Streptophyta|629.1|890.9|morris
+Embryophyta|470|515.1|morris
+Tracheophyta|419.3|472.2|morris
+Spermatophyta|329.8|365|morris
+Pinidae|172.1|302.8|morris
+Magnoliopsida|195.4|246.6|morris
+Mollusca|532|549|benton
+Annelida|476.5|636.1|benton
+Teleostei|151.2|252.7|benton
+Caudata|146.8|175.1|benton
+=Other modern birds|60.2|86.8|benton

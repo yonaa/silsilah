@@ -1,0 +1,403 @@
+cellular organisms|All life
+ Bacteria|Bacteria
+  Cyanobacteria|Blue-green bacteria
+   Prochlorococcus|Prochlorococcus
+   Nostoc|Nostoc
+   Arthrospira|Spirulina
+  Proteobacteria|Proteobacteria
+   Alphaproteobacteria|Alphaproteobacteria
+    Rickettsiales|Rickettsias
+    Rhizobium|Root-nodule bacteria
+   Gammaproteobacteria|Gammaproteobacteria
+    Escherichia coli|E. coli
+    Vibrio cholerae|Cholera bacterium
+    Salmonella|Salmonella
+   Betaproteobacteria|Betaproteobacteria
+  Firmicutes|Firmicutes
+   Lactobacillus|Yogurt bacteria
+   Bacillus subtilis|Hay bacillus
+   Staphylococcus aureus|Golden staph
+   Clostridium|Clostridium
+  Actinobacteria|Actinobacteria
+   Streptomyces|Antibiotic makers
+   Mycobacterium tuberculosis|TB bacterium
+   Bifidobacterium|Gut bifidobacteria
+  Bacteroidetes|Gut bacteroidetes
+  Spirochaetes|Spiral bacteria
+  Chlamydiae|Chlamydias
+  Deinococcus-Thermus|Heat and radiation survivors
+ =Archaea and eukaryotes|Archaea and us
+  Euryarchaeota|Methane makers and salt lovers
+   Halobacteria|Salt lovers
+   Methanobacteria|Methane makers
+   Thermococci|Hot-vent archaea
+  Crenarchaeota|Hot-spring archaea
+   Sulfolobus|Acid-spring archaea
+   Pyrolobus|Extreme-heat archaea
+  Thaumarchaeota|Ocean ammonia eaters
+  =Asgard archaea and eukaryotes|Asgard archaea and us
+   Lokiarchaeota|Loki archaea
+   Eukaryota|Life with a cell nucleus
+    =Plants, algae and their kin|Plants, algae and their kin
+     Chloroplastida|Green plants and algae
+      Chlorophyta|Green algae
+       Chlamydomonas|Swimming green algae
+       Ulva|Sea lettuce
+       Volvox|Volvox
+      Streptophyta|Land plants and kin
+       Charales|Stoneworts
+       Embryophyta|Land plants
+        Marchantiophyta|Liverworts
+        Bryophyta|Mosses
+        Anthocerotophyta|Hornworts
+        Tracheophyta|Plants with veins
+         Lycopodiopsida|Clubmosses
+         Polypodiopsida|Ferns and horsetails
+         Spermatophyta|Seed plants
+          Pinidae|Conifers
+           Pinus|Pines
+           Sequoiadendron giganteum|Giant sequoia
+          Cycadales|Cycads
+          Ginkgo biloba|Ginkgo
+          Magnoliopsida|Flowering plants
+           Amborella trichopoda|Amborella
+           Nymphaeales|Water lilies
+           Laurales|Avocado, cinnamon and laurel
+           Liliopsida|Monocots
+            Orchidaceae|Orchids
+            Arecaceae|Palms
+            Poaceae|Grasses
+             Oryza sativa|Rice
+             Zea mays|Maize
+             Bambusoideae|Bamboos
+            Musa|Bananas
+           eudicotyledons|Eudicots
+            Rosaceae|Roses, apples and strawberries
+            Fabaceae|Beans and peas
+            Solanaceae|Tomato, potato and chilli
+            Asteraceae|Daisies and sunflowers
+            Cactaceae|Cacti
+            Fagaceae|Oaks and beeches
+            Rafflesia arnoldii|Giant corpse flower
+     Rhodophyceae|Red algae
+     SAR|SAR group
+      Stramenopiles|Kelp, diatoms and kin
+       Phaeophyceae|Kelp and brown algae
+       Bacillariophyta|Diatoms
+       Oomycetes|Water moulds
+      Alveolata|Alveolates
+       Dinophyceae|Dinoflagellates
+       Ciliophora|Ciliates
+       Plasmodium|Malaria parasites
+      Rhizaria|Forams and radiolarians
+     Haptophyta|Chalk-making algae
+    Euglenozoa|Euglena and kin
+     Euglena|Euglena
+     Trypanosoma|Sleeping-sickness parasites
+    Metamonada|Giardia and kin
+     Giardia|Giardia
+     Trichomonas|Trichomonas
+    =Amoebas, fungi and animals|Amoebas, fungi and animals
+     Amoebozoa|Amoebas and slime moulds
+      Amoeba proteus|Giant amoeba
+      Physarum polycephalum|Many-headed slime mould
+      Dictyostelium|Social amoebas
+     Opisthokonta|Fungi and animals
+      Fungi|Fungi
+       Chytridiomycota|Chytrids
+       Mucorales|Bread moulds
+       Glomeromycotina|Root-partner fungi
+       Ascomycota|Sac fungi
+        Saccharomyces cerevisiae|Baker's yeast
+        Penicillium|Penicillin mould
+        Aspergillus|Aspergillus
+        Morchella|Morels
+        Tuber|Truffles
+        Cordyceps|Insect-eating fungi
+       Basidiomycota|Mushrooms and kin
+        Agaricus bisporus|Button mushroom
+        Amanita muscaria|Fly agaric
+        Pleurotus ostreatus|Oyster mushroom
+        Pucciniales|Rust fungi
+        Ganoderma|Bracket fungi
+      Holozoa|Animals and their single-celled kin
+       Ichthyosporea|Ichthyosporeans
+       Filasterea|Filastereans
+       =Collar cells and animals|Collar cells and animals
+        Choanoflagellida|Collar flagellates
+        Metazoa|Animals
+         Porifera|Sponges|?
+          Demospongiae|Bath sponges
+          Hexactinellida|Glass sponges
+          Calcarea|Chalk sponges
+         Ctenophora (phylum ncbi:10197)|Comb jellies|?
+         =Animals with tissues|Placozoans, jellyfish and us
+          Placozoa|Placozoans
+          Cnidaria|Jellyfish and corals
+           Anthozoa|Corals and anemones
+            Scleractinia|Stony corals
+            Actiniaria|Sea anemones
+           Scyphozoa|True jellyfish
+           Cubozoa|Box jellyfish
+           Hydrozoa|Hydra and kin
+          Bilateria|Animals with a left and right
+           Protostomia|Insects, snails, worms and kin
+            Ecdysozoa|Animals that moult
+             Nematoda|Roundworms
+             Tardigrada|Water bears
+             Onychophora|Velvet worms
+             Arthropoda|Arthropods
+              Chelicerata|Spiders and kin
+               Araneae|Spiders
+               Scorpiones|Scorpions
+               Acari|Mites and ticks
+               Xiphosura|Horseshoe crabs
+              Myriapoda|Centipedes and millipedes
+              Pancrustacea|Crustaceans and insects
+               Decapoda (order in Pancrustacea)|Crabs, shrimps and lobsters
+               Cirripedia|Barnacles
+               Copepoda|Copepods
+               Branchiopoda|Water fleas and fairy shrimps
+               Insecta|Insects
+                Odonata|Dragonflies
+                Orthoptera|Grasshoppers and crickets
+                Blattodea|Cockroaches and termites
+                Mantodea|Mantises
+                Phasmatodea|Stick insects
+                Hemiptera|True bugs
+                Coleoptera|Beetles
+                Lepidoptera|Butterflies and moths
+                Diptera|Flies and mosquitoes
+                Hymenoptera|Bees, ants and wasps
+            Lophotrochozoa|Molluscs, earthworms and kin
+             Mollusca|Molluscs
+              Gastropoda|Snails and slugs
+              Bivalvia|Clams and oysters
+              Cephalopoda|Octopuses and squids
+               Octopoda|Octopuses
+               Nautilidae|Nautiluses
+               Decapodiformes|Squids and cuttlefish
+              Polyplacophora|Chitons
+             Annelida|Segmented worms
+              Clitellata|Earthworms and leeches
+              Sabellida|Fan worms
+             Brachiopoda|Lamp shells
+             Platyhelminthes|Flatworms
+             Rotifera|Wheel animals
+             Bryozoa|Moss animals
+           Deuterostomia|Starfish, acorn worms and us
+            Echinodermata|Starfish and kin
+             Asteroidea|Starfish
+             Echinoidea|Sea urchins
+             Holothuroidea|Sea cucumbers
+             Ophiuroidea|Brittle stars
+             Crinoidea|Sea lilies
+            Hemichordata|Acorn worms
+            Chordata|Animals with a notochord
+             Cephalochordata|Lancelets
+             =Tunicates and vertebrates|Sea squirts and vertebrates
+              Tunicata|Sea squirts
+              Vertebrata|Animals with a backbone
+               Cyclostomata|Jawless fish
+                Myxini|Hagfish
+                Hyperoartia|Lampreys
+               Gnathostomata (superclass in phylum Chordata)|Animals with jaws
+                Chondrichthyes|Cartilage fish
+                 Holocephali|Ghost sharks
+                 Elasmobranchii|Sharks and rays
+                  Lamniformes|Great white and kin
+                  Carcharhiniformes|Tiger and hammerhead sharks
+                  Rhincodon typus|Whale shark
+                  Batoidea|Rays and skates
+                Euteleostomi|Animals with bony skeletons
+                 Actinopterygii|Ray-finned fish
+                  Polypteridae|Bichirs
+                  Acipenseriformes|Sturgeons and paddlefish
+                  Lepisosteidae|Gars
+                  Teleostei|Teleost fish
+                   Anguilliformes|Eels
+                   Cypriniformes|Carp and zebrafish
+                   Siluriformes|Catfish
+                   Salmoniformes|Salmon and trout
+                   Gadiformes|Cod
+                   Syngnathidae|Seahorses and pipefish
+                   Scombridae|Tuna and mackerel
+                   Tetraodontiformes|Pufferfish and sunfish
+                   Cichlidae|Cichlids
+                   Osphronemidae|Gouramis and bettas
+                 Sarcopterygii|Lobe-finned fish and us
+                  Coelacanthiformes|Coelacanths
+                  =Lungfish and four-limbed animals|Lungfish and four-limbed animals
+                   Dipnoi|Lungfish
+                   Tetrapoda|Animals with four limbs
+                    Amphibia|Amphibians
+                     Anura|Frogs and toads
+                      Bufonidae|True toads
+                      Dendrobatidae|Poison frogs
+                      Rhacophoridae|Gliding frogs
+                     Caudata|Salamanders
+                      Ambystoma mexicanum|Axolotl
+                      Cryptobranchidae|Giant salamanders
+                     Gymnophiona|Caecilians
+                    Amniota|Animals that can breed away from water
+                     Sauropsida|Reptiles and birds
+                      Testudines|Turtles
+                       Cheloniidae|Sea turtles
+                       Testudinidae|Tortoises
+                      Lepidosauria|Lizards, snakes and tuatara
+                       Sphenodon|Tuatara
+                       Squamata|Lizards and snakes
+                        Gekkota|Geckos
+                        Varanus komodoensis|Komodo dragon
+                        Iguania|Iguanas and chameleons
+                        Serpentes|Snakes
+                         Pythonidae|Pythons
+                         Elapidae|Cobras and kin
+                         Viperidae|Vipers
+                      Archosauria|Crocodiles, dinosaurs and birds
+                       Crocodylia|Crocodiles
+                       Dinosauria|Dinosaurs
+                        Ornithischia|Triceratops and kin|x
+                        Sauropoda|Long-necked dinosaurs|x
+                        Theropoda|Meat-eating dinosaurs and birds
+                         Tyrannosaurus rex|Tyrannosaurus rex|x
+                         Aves|Birds
+                          Palaeognathae|Ostriches, emus and kiwis
+                           Struthio|Ostriches
+                           Apteryx|Kiwis
+                           Casuariidae|Cassowaries and emus
+                          Galliformes|Chickens and pheasants
+                           Gallus gallus|Chicken
+                           Pavo|Peafowl
+                          Anseriformes|Ducks and geese
+                          =Other modern birds|Most other birds
+                           Columbiformes|Pigeons
+                           Trochilidae|Hummingbirds
+                           Sphenisciformes|Penguins
+                           Strigiformes|Owls
+                           Accipitriformes|Eagles and hawks
+                           Bucerotidae|Hornbills
+                           Psittaciformes|Parrots
+                           Passeriformes|Songbirds
+                            Corvidae|Crows
+                            Paradisaeidae|Birds-of-paradise
+                            Fringillidae|Finches
+                     Mammalia|Mammals
+                      Monotremata|Egg-laying mammals
+                       Ornithorhynchus anatinus|Platypus
+                       Tachyglossidae|Echidnas
+                      Theria|Mammals born live
+                       Metatheria|Marsupials
+                        Didelphidae|Opossums
+                        Macropodidae|Kangaroos and wallabies
+                        Phascolarctos cinereus|Koala
+                        Sarcophilus harrisii|Tasmanian devil
+                        Vombatidae|Wombats
+                        Phalangeridae|Cuscuses
+                       Eutheria|Placental mammals
+                        Afrotheria|Elephants and kin
+                         Elephantidae|Elephants
+                          Loxodonta africana|African elephant
+                          Elephas maximus|Asian elephant
+                          Mammuthus primigenius|Woolly mammoth|x
+                         Sirenia|Dugongs and manatees
+                         Hyracoidea|Hyraxes
+                         Orycteropus afer|Aardvark
+                         Tenrecidae|Tenrecs
+                        Xenarthra|Sloths, armadillos and anteaters
+                         Folivora|Sloths
+                         Cingulata|Armadillos
+                         Vermilingua|Anteaters
+                        Boreoeutheria|Most placental mammals
+                         Laurasiatheria|Bats, whales, dogs and kin
+                          Eulipotyphla|Hedgehogs, moles and shrews
+                          Chiroptera|Bats
+                           Pteropodidae|Flying foxes
+                           Desmodontinae|Vampire bats
+                          Pholidota|Pangolins
+                          Carnivora|Carnivores
+                           Felidae|Cats
+                            Panthera tigris|Tiger
+                            Panthera leo|Lion
+                            Felis catus|House cat
+                           Canidae|Dogs and foxes
+                            Canis lupus familiaris|Dog
+                            Vulpes|Foxes
+                           Ursidae|Bears
+                            Ailuropoda melanoleuca|Giant panda
+                            Helarctos malayanus|Sun bear
+                           Mustelidae|Weasels and otters
+                           Phocidae|True seals
+                          Perissodactyla|Horses, rhinos and tapirs
+                           Equidae|Horses
+                           Rhinocerotidae|Rhinos
+                           Tapiridae|Tapirs
+                          Cetartiodactyla|Cows, pigs, hippos and whales
+                           Suidae|Pigs
+                           Camelidae|Camels
+                           Bovidae|Cows, goats and antelopes
+                           Giraffidae|Giraffes
+                           Hippopotamidae|Hippos
+                           Cetacea|Whales and dolphins
+                            Balaenoptera musculus|Blue whale
+                            Physeter|Sperm whale
+                            Delphinidae|Dolphins and orca
+                         Euarchontoglires|Rodents, rabbits, primates and kin
+                          Glires|Rodents and rabbits
+                           Lagomorpha|Rabbits and hares
+                           Rodentia|Rodents
+                            Mus musculus|House mouse
+                            Rattus|Rats
+                            Sciuridae|Squirrels
+                            Castor|Beavers
+                            Hystricidae|Old World porcupines
+                            Cavia porcellus|Guinea pig
+                          =Treeshrews, colugos and primates|Treeshrews, colugos and primates|?
+                           Scandentia|Treeshrews|?
+                           Dermoptera|Colugos
+                           Primates|Primates
+                            Strepsirrhini|Lemurs and lorises
+                             Lemuridae|True lemurs
+                             Daubentonia madagascariensis|Aye-aye
+                             Lorisidae|Lorises
+                             Galagidae|Bushbabies
+                            Haplorrhini|Dry-nosed primates
+                             Tarsiidae|Tarsiers
+                             Simiiformes|Monkeys and apes
+                              Platyrrhini|Monkeys of the Americas
+                               Cebidae|Capuchins and squirrel monkeys
+                               Atelidae|Spider and howler monkeys
+                               Callitrichinae|Marmosets and tamarins
+                              Catarrhini|Old World monkeys and apes
+                               Cercopithecidae|Old World monkeys
+                                Macaca|Macaques
+                                Papio|Baboons
+                                Nasalis larvatus|Proboscis monkey
+                                Trachypithecus|Leaf monkeys
+                               Hominoidea|Apes
+                                Hylobatidae|Gibbons
+                                Hominidae|Great apes
+                                 Pongo|Orangutans
+                                  Pongo abelii|Sumatran orangutan
+                                  Pongo pygmaeus|Bornean orangutan
+                                  Pongo tapanuliensis|Tapanuli orangutan
+                                 Homininae|Gorillas, chimpanzees and us
+                                  Gorilla|Gorillas
+                                  =Chimpanzees and humans|Chimpanzees and us
+                                   Pan|Chimpanzees and bonobos
+                                    Pan troglodytes|Chimpanzee
+                                    Pan paniscus|Bonobo
+                                   =Human line|The human line
+                                    Ardipithecus|Ardipithecus|x?
+                                    Paranthropus|Robust australopiths|x?
+                                    Australopithecus|Lucy and kin|x?
+                                    Homo|Humans in the wide sense
+                                     Homo habilis|Homo habilis|x?
+                                     Homo erectus|Homo erectus, incl. Java Man|x?
+                                     Homo floresiensis|Homo floresiensis, the "hobbit"|x?
+                                     Homo naledi|Homo naledi|x?
+                                     =Late humans|Us, Neanderthals and Denisovans
+                                      =Neanderthals and Denisovans|Neanderthals and Denisovans|x
+                                       Homo sapiens neanderthalensis|Neanderthals|x
+                                       Homo sapiens ssp. Denisova|Denisovans|x
+                                      Homo sapiens|Us
